@@ -1146,10 +1146,11 @@ window.KD_CATALOG = {
   "articles": [
     {
       "slug": "rabochee-mesto-v-semnoy-kvartire",
-      "title": "Рабочее место в съёмной квартире: без сверления и следов",
+      "title": "Куда поставить стол в съёмной квартире: собрать за вечер",
       "block_title": "Без отверстий в стенах",
       "product_ids": [
         "onkron-g80",
+        "laptop-stand-aluminum-folding",
         "xiaomi-lightbar",
         "cable-management-kit",
         "umnyy-udlinitel-ekf-connect"
