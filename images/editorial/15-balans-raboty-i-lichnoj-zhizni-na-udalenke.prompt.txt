@@ -1,0 +1,27 @@
+Файл: 15-balans-raboty-i-lichnoj-zhizni-na-udalenke.jpg (1376×768)
+Статья: /article/balans-raboty-i-lichnoj-zhizni-na-udalenke/
+Создано: 2026-12-14
+Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 2 итерации:
+вторая — правка того же кадра, чтобы убрать логотип с крышки ноутбука.
+Постобработка: кадрирование до 1376×768 и JPEG-сжатие (качество 81) через sharp; подписи
+«4–5 СПРИНТОВ ПО 45–50 МИН», «15 МИН НА ПОЧТУ», «20 МИН НА ИТОГИ В ПЯТНИЦУ» и линия-указатель
+на кубик-таймер наложены редакцией слоем SVG. Варианты 320/640 созданы заново.
+Смысл кадра: рабочий день закрыт, но ритм задан цифрами — спринты, почта, итоги недели.
+Все числа взяты из текста статьи.
+
+Провенанс и права:
+- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
+  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
+- Модель товара не изображается: ноутбук, лампа и таймер обобщённые.
+- Сторонние лицензии не применяются: картинка наша, как и остальные обложки редакции.
+
+Промпт:
+Wide 16:9 hand-drawn editorial illustration for a home-office magazine, quiet evening mood: deep
+warm charcoal and navy background, fine graphite ink outlines, muted palette of warm oak, cream,
+dusty blue and amber lamp glow. Scene: a home-office desk at night, seen slightly from the side.
+A CLOSED laptop lies flat on the desk, a small wooden cube kitchen timer stands next to it, a
+ceramic cup and a paper notebook beside them, a slim desk lamp casts warm amber light, a chair is
+pushed back from the desk, and at the right edge a window shows deep dark blue evening outside
+with a soft curtain. Cozy, calm, end-of-workday feeling, restrained detail, plenty of empty dark
+space at the top and on the left for captions. No people, no open screens, no screen content, no
+clocks with numbers, no text, letters, numbers, labels, arrows, logos or brand marks.

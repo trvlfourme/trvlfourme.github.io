@@ -1,0 +1,26 @@
+Файл: 17-domashnij-ofis-s-nulya-nedorogo.jpg (1376×768)
+Статья: /article/domashnij-ofis-s-nulya-nedorogo/
+Создано: 2026-12-14
+Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 1 итерация.
+Постобработка: кадрирование до 1376×768 и JPEG-сжатие (качество 81) через sharp; подписи
+«СОБРАТЬ ЗА 3 МЕСЯЦА», «ТРИ КОРЗИНЫ ПО БЮДЖЕТУ» и линия-указатель наложены слоем SVG.
+Варианты 320/640 созданы заново.
+Смысл кадра: рабочий уголок собран из малого — стол у окна, стул, лампа, ноутбук, растение и
+стопка книг вместо полок. Числа из текста: план апгрейда на 3 месяца и три готовые корзины.
+Цены в кадре не печатаются.
+
+Провенанс и права:
+- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
+  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
+- Модель товара не изображается: мебель и техника обобщённые, без брендов.
+- Сторонние лицензии не применяются: картинка наша, как и остальные обложки редакции.
+
+Промпт:
+Wide 16:9 hand-drawn editorial illustration for a home-office magazine, bright airy morning: warm
+cream wall, pale oak floor, light curtains, soft daylight from a window on the left, fine graphite
+ink outlines, muted palette of oak, cream, sage and slate. Scene: the simplest possible home
+office by the window — one plain wooden desk with a laptop, one simple upholstered chair, a small
+desk lamp, a single potted plant, a short stack of books on the floor, empty wall with no shelves,
+no frames, nothing extra. Clearly inexpensive, tidy, calm, uncluttered, lots of empty wall space
+in the upper right and above the desk for captions. No people, no rugs, no decoration, no text,
+letters, numbers, labels, logos or brand marks.

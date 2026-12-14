@@ -1,0 +1,29 @@
+Файл: 18-ergonomika-rabochego-mesta-nastroyka.jpg (1376×768)
+Статья: /article/ergonomika-rabochego-mesta-nastroyka/
+Создано: 2026-12-14
+Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 1 итерация.
+Постобработка: кадрирование до 1376×768 и JPEG-сжатие (качество 81) через sharp; мерная линия
+высоты стола и подписи «ДО ЭКРАНА 60–70 СМ», «СТОЛ 72–78 СМ», «СИДЕНЬЕ 40–48 СМ» наложены
+слоем SVG. Служебная подпись, которую модель поставила у монитора, закрыта фоном. Варианты
+320/640 созданы заново.
+Смысл кадра: рабочее место в профиль и три размера, которые проверяют при настройке.
+Числа взяты из текста статьи: расстояние до экрана 60–70 см, высота стола 72–78 см, глубина
+сиденья 40–48 см.
+
+Провенанс и права:
+- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
+  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
+- Модель товара не изображается: стол, монитор и кресло обобщённые.
+- Сторонние лицензии не применяются: картинка наша, как и остальные обложки редакции.
+
+Промпт:
+Wide 16:9 hand-drawn editorial info-graphic illustration for a home-office magazine: warm cream
+paper background with fine grain, thin graphite ink outlines, muted palette of pale oak, slate
+grey, sage and small amber accents. Scene: a complete workstation in strict SIDE PROFILE, no
+person — a plain wooden desk with a slim monitor on a stand, an external keyboard, and an
+ergonomic office chair in front of it, five-star base with castors, armrest visible. Clean
+measured technical-drawing feel, subtle floor line and soft shadow, everything drawn to realistic
+proportions: desk surface at mid height, monitor top edge slightly above the desk, chair seat
+below the desk. Keep generous empty cream space in the upper left area and above the desk for
+measurement labels. No people, no walls, no decoration, no text, letters, numbers, labels, rulers,
+arrows, logos or brand marks.

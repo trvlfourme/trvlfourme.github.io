@@ -33,10 +33,10 @@
 | `12-rabota-za-noutbukom-bez-boli-v-shee.jpg` | Работа за ноутбуком без боли в шее: 4 аксессуара и один навык | `rabota-za-noutbukom-bez-boli-v-shee.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
 | `13-akusticheskie-paneli-dlya-domashnego-kabineta.jpg` | Акустические панели для домашнего кабинета: убираем эхо | `akusticheskie-paneli-dlya-domashnego-kabineta.svg` | собственная графика, SVG  | 2026-11-20 | 2026-11-20 · заменена 2026-12-14 на генерацию, см. раздел ниже |
 | `14-kabel-menedzhment-pod-stolom-svoimi-rukami.jpg` | Кабель-менеджмент под столом: пошаговый гайд своими руками | `kabeli-pod-stolom.svg` | собственная графика, SVG  | 2026-11-20 | 2026-11-20 |
-| `15-balans-raboty-i-lichnoj-zhizni-na-udalenke.jpg` | Баланс работы и личной жизни на удаленке: как перестать перерабатывать в 2026 году | `balans-raboty-i-lichnoj-zhizni-na-udalenke.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 |
-| `16-chto-podarit-udelenshchiku.jpg` | Что подарить удалёнщику: 9 вещей, которые не лягут в ящик | `chto-podarit-udelenshchiku.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 |
-| `17-domashnij-ofis-s-nulya-nedorogo.jpg` | Домашний офис с нуля недорого: что купить в первую очередь | `domashnij-ofis-s-nulya-nedorogo.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 |
-| `18-ergonomika-rabochego-mesta-nastroyka.jpg` | Эргономика рабочего места дома: настройка за 30 минут | `ergonomika-rabochego-mesta-nastroyka.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
+| `15-balans-raboty-i-lichnoj-zhizni-na-udalenke.jpg` | Баланс работы и личной жизни на удаленке: как перестать перерабатывать в 2026 году | `balans-raboty-i-lichnoj-zhizni-na-udalenke.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 | заменена 2026-12-14 на генерацию, см. раздел ниже |
+| `16-chto-podarit-udelenshchiku.jpg` | Что подарить удалёнщику: 9 вещей, которые не лягут в ящик | `chto-podarit-udelenshchiku.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 | заменена 2026-12-14 на генерацию, см. раздел ниже |
+| `17-domashnij-ofis-s-nulya-nedorogo.jpg` | Домашний офис с нуля недорого: что купить в первую очередь | `domashnij-ofis-s-nulya-nedorogo.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 | заменена 2026-12-14 на генерацию, см. раздел ниже |
+| `18-ergonomika-rabochego-mesta-nastroyka.jpg` | Эргономика рабочего места дома: настройка за 30 минут | `ergonomika-rabochego-mesta-nastroyka.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 | заменена 2026-12-14 на генерацию, см. раздел ниже |
 | `19-kuda-postavit-rabochij-stol-v-komnate.jpg` | Куда поставить рабочий стол: свет из окна, батарея и розетки | `kuda-postavit-rabochij-stol.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 |
 | `20-rabochee-mesto-dlya-dvoih-v-komnate.jpg` | Рабочее место для двоих в одной комнате: расстановка и тишина | `rabochee-mesto-dlya-dvoih-v-komnate.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
 | `21-rabochee-mesto-na-balkone.jpg` | Рабочее место на балконе: инженерия, а не картинка | `rabochij-stol-na-balkone.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 |
@@ -64,6 +64,10 @@
 | `rental-clamp-desk.jpg` | Рабочее место в съёмной квартире: без сверления и следов | `rental-clamp-desk.prompt.txt` | генерация ИИ (Codebuff, image-gen), редакция 2026-12-14 по замечаниям владельца, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
 | `10-5-luchshih-ergonomichnyh-kresel-rejting.jpg` | 5 лучших эргономичных кресел до 35 000 рублей: честный рейтинг | `10-5-luchshih-ergonomichnyh-kresel-rejting.prompt.txt` | генерация ИИ (Codebuff, image-gen) + подписи SVG, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
 | `13-akusticheskie-paneli-dlya-domashnego-kabineta.jpg` | Акустические панели для домашнего кабинета: убираем эхо | `13-akusticheskie-paneli-dlya-domashnego-kabineta.prompt.txt` | генерация ИИ (Codebuff, image-gen) + подписи SVG, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
+| `15-balans-raboty-i-lichnoj-zhizni-na-udalenke.jpg` | Баланс работы и личной жизни на удаленке | `15-balans-raboty-i-lichnoj-zhizni-na-udalenke.prompt.txt` | генерация ИИ (Codebuff, image-gen) + подписи SVG, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
+| `16-chto-podarit-udelenshchiku.jpg` | Что подарить удалёнщику | `16-chto-podarit-udelenshchiku.prompt.txt` | генерация ИИ (Codebuff, image-gen) + подписи SVG, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
+| `17-domashnij-ofis-s-nulya-nedorogo.jpg` | Домашний офис с нуля недорого | `17-domashnij-ofis-s-nulya-nedorogo.prompt.txt` | генерация ИИ (Codebuff, image-gen) + подписи SVG, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
+| `18-ergonomika-rabochego-mesta-nastroyka.jpg` | Эргономика рабочего места дома: настройка за 30 минут | `18-ergonomika-rabochego-mesta-nastroyka.prompt.txt` | генерация ИИ (Codebuff, image-gen) + подписи SVG, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
 
 ## Старые обложки `images/editorial/*.jpg`
 

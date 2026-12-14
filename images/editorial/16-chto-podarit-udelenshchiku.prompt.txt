@@ -1,0 +1,25 @@
+Файл: 16-chto-podarit-udelenshchiku.jpg (1376×768)
+Статья: /article/chto-podarit-udelenshchiku/
+Создано: 2026-12-14
+Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 1 итерация.
+Постобработка: кадр сжат до 1376×648, снизу добавлена светлая полоса 132 px с подписями
+«9 ВЕЩЕЙ», «ПОРТ НА 60–100 ВТ», «БОЛЬШЕ 4 ЧАСОВ» — текст наложен слоем SVG через sharp.
+Варианты 320/640 созданы заново.
+Смысл кадра: раскладка подарков, которые действительно нужны за столом, и три числа из текста —
+девять вещей, порт зарядки 60–100 Вт, работа больше четырёх часов за столом.
+
+Провенанс и права:
+- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
+  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
+- Модель товара не изображается: предметы обобщённые, без брендов.
+- Сторонние лицензии не применяются: картинка наша, как и остальные обложки редакции.
+
+Промпт:
+Wide 16:9 hand-drawn editorial illustration, flat-lay top view of a light oak desk, warm cream
+paper background, fine graphite ink outlines, muted palette of oak, cream, sage, slate and soft
+amber accents, gentle daylight, soft shadows. Gifts for a remote worker arranged neatly in a
+left-to-right band: a compact computer mouse, a small folding aluminium laptop stand, a plain
+ceramic mug, a kraft-paper wrapped small parcel with twine, over-ear headphones, a slim notebook
+with a pen, a tiny potted plant, a small desk lamp, and a short charging cable with a small power
+adapter. Even spacing, nothing overlapping, tidy composition, magazine-quality restraint. No
+text, letters, numbers, labels, logos, brand marks or people.
