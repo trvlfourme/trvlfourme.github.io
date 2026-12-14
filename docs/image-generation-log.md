@@ -16,6 +16,7 @@
 | `rabochee-mesto-v-odnushke-s-rebenkom` | /article/rabochee-mesto-v-odnushke-s-rebenkom/ | `images/editorial/one-room-adult-and-kid.jpg` | 2026-12-14 | Codebuff, generate_image (image-gen) | `images/editorial/one-room-adult-and-kid.prompt.txt` | обложка статьи, 1376×774 |
 | `rabochee-mesto-v-semnoy-kvartire` | /article/rabochee-mesto-v-semnoy-kvartire/ | `images/editorial/rental-clamp-desk.jpg` | 2026-12-14 | Codebuff, generate_image (image-gen) | `images/editorial/rental-clamp-desk.prompt.txt` | обложка статьи, 1376×774 |
 | `5-luchshih-ergonomichnyh-kresel-rejting` | /article/5-luchshih-ergonomichnyh-kresel-rejting/ | `images/editorial/10-5-luchshih-ergonomichnyh-kresel-rejting.jpg` | 2026-12-14 | Codebuff, generate_image (image-gen) + подписи SVG/sharp | `images/editorial/10-5-luchshih-ergonomichnyh-kresel-rejting.prompt.txt` | обложка статьи вместо SVG-кадра, 1376×768, 52 КБ |
+| `akusticheskie-paneli-dlya-domashnego-kabineta` | /article/akusticheskie-paneli-dlya-domashnego-kabineta/ | `images/editorial/13-akusticheskie-paneli-dlya-domashnego-kabineta.jpg` | 2026-12-14 | Codebuff, generate_image (image-gen) + подписи SVG/sharp | `images/editorial/13-akusticheskie-paneli-dlya-domashnego-kabineta.prompt.txt` | обложка статьи вместо SVG-кадра, 1376×768, 58 КБ |
 
 ## Ревизии обложек по замечаниям владельца (2026-12-14)
 

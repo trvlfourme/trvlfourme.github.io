@@ -1,0 +1,27 @@
+Файл: 13-akusticheskie-paneli-dlya-domashnego-kabineta.jpg (1376×768)
+Статья: /article/akusticheskie-paneli-dlya-domashnego-kabineta/
+Создано: 2026-12-14
+Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 1 итерация кадра.
+Постобработка: кадрирование до 1376×768, лёгкая правка яркости и JPEG-сжатие (качество 81)
+через sharp; подписи «ПАНЕЛИ 1 × 0,5 М», «ЗАЗОР ОТ СТЕНЫ 2–5 СМ», «20–24 ПАНЕЛИ НА КОМНАТУ 30 М³»
+и линия-указатель наложены редакцией слоем SVG, не нейросетью. Варианты 320/640 созданы заново.
+Смысл кадра: панели висят в зоне первых отражений за монитором, а не «равномерно по стене»;
+их нужно много. Числа взяты из текста статьи.
+
+Провенанс и права:
+- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
+  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
+- Модель товара не изображается: панели, монитор и лампа обобщённые.
+- Сторонние лицензии не применяются: картинка наша, как и остальные обложки редакции.
+
+Промпт:
+Wide 16:9 hand-drawn editorial illustration for a home-office magazine, evening mood: deep warm
+charcoal wall, fine graphite ink outlines, muted palette of warm grey, beige felt, walnut wood
+and soft amber lamp glow as the only light. Scene: a home-office wall seen straight on behind a
+desk. A cluster of six-sided felt acoustic panels in warm grey and beige is mounted on the wall
+above and around a desktop monitor that is seen from behind (plain dark back, no screen content,
+no logos). The desk edge and a small desk lamp with warm amber glow are visible at the bottom.
+Panels cast soft shadows and one panel stands slightly away from the wall on small spacers to
+show an air gap. Calm, elegant, restrained detail, generous empty dark space on the left side for
+captions. No people, no wires hanging, no text, letters, numbers, labels, rulers, arrows, logos
+or brand marks.

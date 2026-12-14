@@ -31,7 +31,7 @@
 | `10-5-luchshih-ergonomichnyh-kresel-rejting.jpg` | 5 лучших эргономичных кресел до 35 000 рублей: честный рейтинг | `5-luchshih-ergonomichnyh-kresel-rejting.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 · заменена 2026-12-14 на генерацию, см. раздел ниже |
 | `11-printer-dlya-doma-kompaktno-i-kuda-postavit.jpg` | Принтер для дома: как выбрать компактный и куда его поставить | `printer-dlya-doma-kompaktno-i-kuda-postavit.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
 | `12-rabota-za-noutbukom-bez-boli-v-shee.jpg` | Работа за ноутбуком без боли в шее: 4 аксессуара и один навык | `rabota-za-noutbukom-bez-boli-v-shee.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
-| `13-akusticheskie-paneli-dlya-domashnego-kabineta.jpg` | Акустические панели для домашнего кабинета: убираем эхо | `akusticheskie-paneli-dlya-domashnego-kabineta.svg` | собственная графика, SVG  | 2026-11-20 | 2026-11-20 |
+| `13-akusticheskie-paneli-dlya-domashnego-kabineta.jpg` | Акустические панели для домашнего кабинета: убираем эхо | `akusticheskie-paneli-dlya-domashnego-kabineta.svg` | собственная графика, SVG  | 2026-11-20 | 2026-11-20 · заменена 2026-12-14 на генерацию, см. раздел ниже |
 | `14-kabel-menedzhment-pod-stolom-svoimi-rukami.jpg` | Кабель-менеджмент под столом: пошаговый гайд своими руками | `kabeli-pod-stolom.svg` | собственная графика, SVG  | 2026-11-20 | 2026-11-20 |
 | `15-balans-raboty-i-lichnoj-zhizni-na-udalenke.jpg` | Баланс работы и личной жизни на удаленке: как перестать перерабатывать в 2026 году | `balans-raboty-i-lichnoj-zhizni-na-udalenke.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 |
 | `16-chto-podarit-udelenshchiku.jpg` | Что подарить удалёнщику: 9 вещей, которые не лягут в ящик | `chto-podarit-udelenshchiku.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 |
@@ -63,6 +63,7 @@
 | `one-room-adult-and-kid.jpg` | Рабочее место в 1-комнатной квартире с ребенком: гид 2026 | `one-room-adult-and-kid.prompt.txt` | генерация ИИ (Codebuff, image-gen), редакции 2026-12-14 по замечаниям владельца (включая игрушки вместо рюкзаков на полке), собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
 | `rental-clamp-desk.jpg` | Рабочее место в съёмной квартире: без сверления и следов | `rental-clamp-desk.prompt.txt` | генерация ИИ (Codebuff, image-gen), редакция 2026-12-14 по замечаниям владельца, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
 | `10-5-luchshih-ergonomichnyh-kresel-rejting.jpg` | 5 лучших эргономичных кресел до 35 000 рублей: честный рейтинг | `10-5-luchshih-ergonomichnyh-kresel-rejting.prompt.txt` | генерация ИИ (Codebuff, image-gen) + подписи SVG, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
+| `13-akusticheskie-paneli-dlya-domashnego-kabineta.jpg` | Акустические панели для домашнего кабинета: убираем эхо | `13-akusticheskie-paneli-dlya-domashnego-kabineta.prompt.txt` | генерация ИИ (Codebuff, image-gen) + подписи SVG, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
 
 ## Старые обложки `images/editorial/*.jpg`
 
