@@ -1,0 +1,16 @@
+Файл: travel-hotel-desk.jpg (1376×774, 16:9 под карточку и обложку)
+Задача: иллюстрация к статье /article/udalennaya-rabota-v-poezdke-i-otpuske/
+Создано: 2026-12-14
+Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 1–2 итерации.
+Постобработка: только кадрирование и сжатие (sharp): 1376×774, JPEG q81. Рисунок не менялся,
+подписей и плашек в кадре нет — подпись к картинке стоит в HTML.
+Сцена: комната отеля или вагон: стол у окна, ноутбук, наушники, блокнот, рюкзак, чемодан; за окном город и перевал, людей и пляжа нет.
+
+Провенанс и права:
+- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
+  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
+- Сторонние лицензии не применяются: картинка наша, как и текстовые обложки редакции.
+- Модели товаров не изображаются: мебель и техника обобщённые.
+
+Промпт (итоговая итерация):
+Elegant hand-drawn editorial illustration for a home-office magazine, wide banner, full-bleed composition with no border or frame, in the warm info-graphic style: soft cream paper background with fine grain, muted palette of warm oak wood, slate blue-grey, graphite, cream, small amber accents. A compact hotel-room desk by a large window: a light wood table with a laptop open, over-ear headphones resting beside it, a paper notebook and a pen, a smartphone on a slim stand, a small charger plugged into a wall socket with one neat cable. A slim adult sits at the desk seen from behind at a slight angle, wearing a casual sweater, typing calmly. The laptop screen is a plain dark neutral surface with no interface, no icons and no lines. Outside the window: a quiet European street with rooftops and a distant mountain pass, soft daylight. A canvas backpack leans against the desk leg, a small cabin suitcase stands by the door. Neat, compact, believable, generous margins, crisp measured linework, refined shading, no photorealism. No beach, no sun lounger, no cocktail. Absolutely no text, letters, numbers, labels, logos, brand marks or watermark; no face looking at the camera.

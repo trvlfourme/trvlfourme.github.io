@@ -1,0 +1,16 @@
+Файл: one-room-adult-and-kid.jpg (1376×774, 16:9 под карточку и обложку)
+Задача: иллюстрация к статье /article/rabochee-mesto-v-odnushke-s-rebenkom/
+Создано: 2026-12-14
+Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 1–2 итерации.
+Постобработка: только кадрирование и сжатие (sharp): 1376×774, JPEG q81. Рисунок не менялся,
+подписей и плашек в кадре нет — подпись к картинке стоит в HTML.
+Сцена: одна комната, две зоны: взрослый стол с монитором слева, низкий детский столик с игрушками справа, между ними узкий стеллаж-перегородка.
+
+Провенанс и права:
+- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
+  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
+- Сторонние лицензии не применяются: картинка наша, как и текстовые обложки редакции.
+- Модели товаров не изображаются: мебель и техника обобщённые.
+
+Промпт (итоговая итерация):
+Elegant hand-drawn editorial illustration for a home-office magazine, wide banner, full-bleed composition, in the warm info-graphic style: soft cream paper, muted palette of warm oak wood, slate blue-grey, cream, small amber and one fresh green accent. One single room that holds two clear zones. Left zone: an adult's work desk against the wall with a monitor on a slim arm, a keyboard, a task lamp, a chair pushed in, a felt pinboard above. Right zone: a small child's low table with two simple wooden toys, a soft rug, a low open shelf with a few baskets and books. Between the zones a tall narrow open shelf works as a soft divider without closing the light; same floor line, same warm daylight from one window behind the camera. Both zones the same room, mixed scale obvious: the adult desk clearly taller and wider, the child's table clearly small and low. Neat, tidy but lived-in, generous margins, crisp measured linework, refined shading, no photorealism. Absolutely no text, letters, numbers, labels, logos, brand marks or watermark; no people.

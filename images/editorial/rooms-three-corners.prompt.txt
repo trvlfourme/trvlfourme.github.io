@@ -1,0 +1,16 @@
+Файл: rooms-three-corners.jpg (1376×774, 16:9 под карточку и обложку)
+Задача: иллюстрация к статье /article/v-kakoj-komnate-luchshe-rabotat-na-udalenke/
+Создано: 2026-12-14
+Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 1–2 итерации.
+Постобработка: только кадрирование и сжатие (sharp): 1376×774, JPEG q81. Рисунок не менялся,
+подписей и плашек в кадре нет — подпись к картинке стоит в HTML.
+Сцена: три равные вертикальные панели: кухня, спальня, остеклённая лоджия; одна палитра, одна линия пола, людей нет.
+
+Провенанс и права:
+- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
+  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
+- Сторонние лицензии не применяются: картинка наша, как и текстовые обложки редакции.
+- Модели товаров не изображаются: мебель и техника обобщённые.
+
+Промпт (итоговая итерация):
+Elegant hand-drawn editorial illustration for a home-office magazine, wide banner, full-bleed composition, in the warm info-graphic style: soft cream paper, muted palette of warm oak wood, slate blue-grey, cream, small amber and one fresh green accent. One wide frame divided into three equal vertical panels by two thin graphite lines. Left panel: a small apartment kitchen, upper cabinets, a narrow table against the wall with a laptop and a mug, a window with soft daylight. Middle panel: a bedroom, a bed with a folded blanket, a slim desk beside the bed with a monitor and a lamp, a rug. Right panel: a glazed loggia with a large window, a low radiator, a compact desk with a laptop and a plant, the city view outside. All three panels share the same palette, the same linework, the same floor line and the same quiet daylight; same camera height. Neat, believable, generous margins, crisp measured linework, refined shading, no photorealism. Absolutely no text, letters, numbers, labels, logos, brand marks or watermark; no people.

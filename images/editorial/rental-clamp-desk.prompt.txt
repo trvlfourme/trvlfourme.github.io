@@ -1,0 +1,16 @@
+Файл: rental-clamp-desk.jpg (1376×774, 16:9 под карточку и обложку)
+Задача: иллюстрация к статье /article/rabochee-mesto-v-semnoy-kvartire/
+Создано: 2026-12-14
+Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 1–2 итерации.
+Постобработка: только кадрирование и сжатие (sharp): 1376×774, JPEG q81. Рисунок не менялся,
+подписей и плашек в кадре нет — подпись к картинке стоит в HTML.
+Сцена: стол у окна, монитор на струбцине, складной стул, чистые стены без полок и отверстий, сумка и коврик на полу.
+
+Провенанс и права:
+- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
+  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
+- Сторонние лицензии не применяются: картинка наша, как и текстовые обложки редакции.
+- Модели товаров не изображаются: мебель и техника обобщённые.
+
+Промпт (итоговая итерация):
+Elegant hand-drawn editorial illustration for a home-office magazine, wide banner, full-bleed composition, in the warm info-graphic style: soft cream paper, muted palette of warm oak wood, slate blue-grey, cream, small amber and one fresh green accent. A rented apartment corner, calm and honest: a compact light-wood desk stands in front of a wide window with plain curtains, a monitor is held by a clamp-on arm fixed to the desk edge, a laptop closed beside it, a keyboard and a mug, a folding chair. The walls are completely clean and empty: no shelves, no pictures, no drill holes, only faint paint marks. A fabric tote bag sits on the floor with a rolled mat leaning against it, an extension power strip lies neatly on the floor along the skirting board, a small plant on the windowsill. Same floor line, soft daylight from the window, believable rental look. Neat, tidy but lived-in, generous margins, crisp measured linework, refined shading, no photorealism. Absolutely no text, letters, numbers, labels, logos, brand marks or watermark; no people.

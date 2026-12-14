@@ -40,12 +40,12 @@
 | `19-kuda-postavit-rabochij-stol-v-komnate.jpg` | Куда поставить рабочий стол: свет из окна, батарея и розетки | `kuda-postavit-rabochij-stol.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 |
 | `20-rabochee-mesto-dlya-dvoih-v-komnate.jpg` | Рабочее место для двоих в одной комнате: расстановка и тишина | `rabochee-mesto-dlya-dvoih-v-komnate.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
 | `21-rabochee-mesto-na-balkone.jpg` | Рабочее место на балконе: инженерия, а не картинка | `rabochij-stol-na-balkone.svg` | собственная графика, SVG  | 2026-11-18 | 2026-11-18 |
-| `22-rabochee-mesto-v-odnushke-s-rebenkom.jpg` | Рабочее место в 1-комнатной квартире с ребенком: гид 2026 | `rabochee-mesto-v-odnushke-s-rebenkom.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
-| `23-rabochee-mesto-v-semnoy-kvartire.jpg` | Рабочее место в съёмной квартире: без сверления и следов | `rabochee-mesto-v-semnoy-kvartire.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
+| `22-rabochee-mesto-v-odnushke-s-rebenkom.jpg` | Рабочее место в 1-комнатной квартире с ребенком: гид 2026 | `rabochee-mesto-v-odnushke-s-rebenkom.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 · заменена 2026-12-14 на генерацию, см. раздел ниже |
+| `23-rabochee-mesto-v-semnoy-kvartire.jpg` | Рабочее место в съёмной квартире: без сверления и следов | `rabochee-mesto-v-semnoy-kvartire.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 · заменена 2026-12-14 на генерацию, см. раздел ниже |
 | `24-udalennaya-rabota-s-rebenkom.jpg` | Удалёнка с ребёнком: как выстроить день, а не пережить его | `udalennaya-rabota-s-rebenkom.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
 | `25-metod-svetofor-udalenka-s-detmi.jpg` | Метод «Светофор»: как работать на удаленке с детьми без ссор | `metod-svetofor.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
-| `26-udalennaya-rabota-v-poezdke-i-otpuske.jpg` | Удаленная работа в поездке и отпуске: чек-лист техники и правил | `udalennaya-rabota-v-poezdke-i-otpuske.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
-| `27-v-kakoj-komnate-luchshe-rabotat-na-udalenke.jpg` | В какой комнате лучше работать: спальня, кухня или балкон | `v-kakoj-komnate-luchshe-rabotat-na-udalenke.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
+| `26-udalennaya-rabota-v-poezdke-i-otpuske.jpg` | Удаленная работа в поездке и отпуске: чек-лист техники и правил | `udalennaya-rabota-v-poezdke-i-otpuske.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 · заменена 2026-12-14 на генерацию, см. раздел ниже |
+| `27-v-kakoj-komnate-luchshe-rabotat-na-udalenke.jpg` | В какой комнате лучше работать: спальня, кухня или балкон | `v-kakoj-komnate-luchshe-rabotat-na-udalenke.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 · заменена 2026-12-14 на генерацию, см. раздел ниже |
 
 ## Фото внутри текста
 
@@ -58,6 +58,10 @@
 | Файл | Статья | Исходник | Канал и права | Создано | Сверено |
 |---|---|---|---|---|---|
 | `standing-desk-kinetics.jpg` | Стол с электроприводом: тест моделей и реальная польза для спины | `standing-desk-kinetics.prompt.txt` | генерация ИИ (Codebuff, image-gen), собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
+| `travel-hotel-desk.jpg` | Удаленная работа в поездке и отпуске: чек-лист техники и правил | `travel-hotel-desk.prompt.txt` | генерация ИИ (Codebuff, image-gen), собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
+| `rooms-three-corners.jpg` | В какой комнате лучше работать: спальня, кухня или балкон | `rooms-three-corners.prompt.txt` | генерация ИИ (Codebuff, image-gen), собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
+| `one-room-adult-and-kid.jpg` | Рабочее место в 1-комнатной квартире с ребенком: гид 2026 | `one-room-adult-and-kid.prompt.txt` | генерация ИИ (Codebuff, image-gen), собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
+| `rental-clamp-desk.jpg` | Рабочее место в съёмной квартире: без сверления и следов | `rental-clamp-desk.prompt.txt` | генерация ИИ (Codebuff, image-gen), собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
 
 ## Старые обложки `images/editorial/*.jpg`
 

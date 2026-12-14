@@ -46,7 +46,7 @@ export const SITE_ARTICLES: Article[] = [
     "publishedAt": "2026-11-17",
     "updatedAt": "2026-12-08",
     "readTimeMin": 12,
-    "heroImage": "/images/editorial/23-rabochee-mesto-v-semnoy-kvartire.jpg",
+    "heroImage": "/images/editorial/rental-clamp-desk.jpg",
     "tableOfContents": [
       {
         "id": "sec-pravilo",
@@ -845,7 +845,7 @@ export const SITE_ARTICLES: Article[] = [
     "publishedAt": "2026-10-05",
     "updatedAt": "2026-11-17",
     "readTimeMin": 4,
-    "heroImage": "/images/editorial/22-rabochee-mesto-v-odnushke-s-rebenkom.jpg",
+    "heroImage": "/images/editorial/one-room-adult-and-kid.jpg",
     "tableOfContents": [
       {
         "id": "sec-problem",
@@ -2262,7 +2262,7 @@ export const SITE_ARTICLES: Article[] = [
     "publishedAt": "2026-10-05",
     "updatedAt": "2026-10-05",
     "readTimeMin": 3,
-    "heroImage": "/images/editorial/27-v-kakoj-komnate-luchshe-rabotat-na-udalenke.jpg",
+    "heroImage": "/images/editorial/rooms-three-corners.jpg",
     "tableOfContents": [
       {
         "id": "sec-kitchen",
@@ -2616,7 +2616,7 @@ export const SITE_ARTICLES: Article[] = [
     "publishedAt": "2026-10-06",
     "updatedAt": "2026-10-06",
     "readTimeMin": 7,
-    "heroImage": "/images/editorial/26-udalennaya-rabota-v-poezdke-i-otpuske.jpg",
+    "heroImage": "/images/editorial/travel-hotel-desk.jpg",
     "tableOfContents": [
       {
         "id": "sec-agreements",
