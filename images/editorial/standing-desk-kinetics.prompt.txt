@@ -1,0 +1,34 @@
+Файл: standing-desk-kinetics.jpg (1376×807, 105 КБ; сверху поле 64 px под подписи)
+Основа: images/keep-the-illustration-style-palette-both.jpg — вариант, выбранный владельцем
+Задача: иллюстрация к статье /article/stol-s-elektroprivodom-polza-dlya-spiny/
+Создано: 2026-12-14
+Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 2 итерации.
+Постобработка: подписи «СИДЯ 40 МИН · 72 СМ», «СМЕНА ПОЗЫ», «СТОЯ 20 МИН · 110 СМ»,
+линия и маркеры наложены редакцией через SVG (sharp), не нейросетью. Рисунок при этом
+не менялся: у каждого стола одна центральная стойка с Т-образной ножкой, обе стойки одинаковые.
+
+Провенанс и права:
+- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
+  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
+- Сторонние лицензии не применяются: картинка наша, как и текстовые обложки редакции.
+- Модель товара не изображается: столы обобщённые, двухстоечные, одинаковые.
+
+Промпт (итоговая итерация):
+Elegant flat editorial illustration for a home-office magazine, in the warm hand-drawn
+info-graphic style: soft cream paper background with fine grain, muted palette of warm wood,
+slate blue-grey metal, graphite, small amber accents. Two IDENTICAL height-adjustable desks,
+same model: wide light wood top with visible front edge and wood grain lines, two separate
+telescoping metal columns per desk, each column ending in its own low T-shaped foot, thin
+crossbar near the floor between them, small control pad on the front edge. LEFT desk stands at
+sitting height, with a carefully drawn adult seated on a simple office chair, feet flat,
+forearms on the desk, monitor at eye level. RIGHT desk is the same desk raised about 40 cm
+higher, with a carefully drawn adult standing and typing, elbows near 90 degrees, monitor at
+eye level. Both people are nicely illustrated with hair, profile facial features, gently shaded
+shirt and trousers, natural hands, calm posture, one facing right and one facing left. Show a
+faint dashed line marking the lower tabletop position under the raised desk and a slim amber
+double-headed arrow between the two heights. Balanced symmetrical composition, generous margins,
+crisp measured linework, refined shading, no photorealism. Absolutely no text, letters, numbers,
+labels, logos or faces looking at camera; keep both figures anonymous but well drawn.
+
+Поправки второй итерации (той же серией): одинаковая длина и толщина столешниц, одинаковые
+колонны и ножки у обоих столов, тонкая стрелка вместо блока, вторая колонна у левого стола.
