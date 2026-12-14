@@ -1,16 +1,11 @@
-Файл: one-room-adult-and-kid.jpg (1376×774, 16:9 под карточку и обложку)
-Задача: иллюстрация к статье /article/rabochee-mesto-v-odnushke-s-rebenkom/
-Создано: 2026-12-14
-Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 1–2 итерации.
-Постобработка: только кадрирование и сжатие (sharp): 1376×774, JPEG q81. Рисунок не менялся,
-подписей и плашек в кадре нет — подпись к картинке стоит в HTML.
-Сцена: одна комната, две зоны: взрослый стол с монитором слева, низкий детский столик с игрушками справа, между ними узкий стеллаж-перегородка.
+Файл: one-room-adult-and-kid.jpg (1376×774, 16:9)
+Создано и пересмотрено: 2026-12-14
+Сервис / модель: Codebuff generate_image / image-gen.
+Итерация: третья; первые два варианта не использованы, потому что не соответствовали нужному формату или деталям сцены.
+Постобработка: кадрирование и JPEG-сжатие через sharp, 1376×774, качество 81; файл 112 КБ. Производные 320/640 созданы заново. Подписей в кадре нет.
+Сцена: Одна комната с двумя зонами: взрослый кабинет и отдельный современный детский стол с ярким стулом, книгами, цветными коробами и рюкзаками.
 
-Провенанс и права:
-- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
-  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
-- Сторонние лицензии не применяются: картинка наша, как и текстовые обложки редакции.
-- Модели товаров не изображаются: мебель и техника обобщённые.
+Провенанс: изображение создано по редакционному промпту. В кадре нет чужих фотографий, логотипов, брендов или узнаваемых людей. Сторонние лицензии не применяются.
 
-Промпт (итоговая итерация):
-Elegant hand-drawn editorial illustration for a home-office magazine, wide banner, full-bleed composition, in the warm info-graphic style: soft cream paper, muted palette of warm oak wood, slate blue-grey, cream, small amber and one fresh green accent. One single room that holds two clear zones. Left zone: an adult's work desk against the wall with a monitor on a slim arm, a keyboard, a task lamp, a chair pushed in, a felt pinboard above. Right zone: a small child's low table with two simple wooden toys, a soft rug, a low open shelf with a few baskets and books. Between the zones a tall narrow open shelf works as a soft divider without closing the light; same floor line, same warm daylight from one window behind the camera. Both zones the same room, mixed scale obvious: the adult desk clearly taller and wider, the child's table clearly small and low. Neat, tidy but lived-in, generous margins, crisp measured linework, refined shading, no photorealism. Absolutely no text, letters, numbers, labels, logos, brand marks or watermark; no people.
+Итоговый промпт:
+Wide 16:9 landscape hand-drawn editorial illustration, warm cream paper, light oak, soft sage, slate, restrained modern colors; refined dark ink outlines and realistic contemporary apartment proportions. One continuous room with two obvious zones. Left: adult office with full-size desk, monitor, keyboard and ergonomic swivel chair. Center: tall slim open bookcase divider. Right: unmistakably modern child zone for a school-age child, not a nursery: clearly smaller low activity desk, colorful contemporary child chair, drawing paper and colored pencils, cube storage with bright fabric bins, children’s books and a school backpack. Add one small framed child’s drawing with no readable writing. Make children’s zone look current and intentional, and clearly different from adult desk. One floor and shared window light. No text, logos or people.

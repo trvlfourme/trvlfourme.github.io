@@ -1,16 +1,11 @@
-Файл: rental-clamp-desk.jpg (1376×774, 16:9 под карточку и обложку)
-Задача: иллюстрация к статье /article/rabochee-mesto-v-semnoy-kvartire/
-Создано: 2026-12-14
-Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 1–2 итерации.
-Постобработка: только кадрирование и сжатие (sharp): 1376×774, JPEG q81. Рисунок не менялся,
-подписей и плашек в кадре нет — подпись к картинке стоит в HTML.
-Сцена: стол у окна, монитор на струбцине, складной стул, чистые стены без полок и отверстий, сумка и коврик на полу.
+Файл: rental-clamp-desk.jpg (1376×774, 16:9)
+Создано и пересмотрено: 2026-12-14
+Сервис / модель: Codebuff generate_image / image-gen.
+Итерация: третья; первые два варианта не использованы, потому что не соответствовали нужному формату или деталям сцены.
+Постобработка: кадрирование и JPEG-сжатие через sharp, 1376×774, качество 81; файл 77 КБ. Производные 320/640 созданы заново. Подписей в кадре нет.
+Сцена: Временное рабочее место в съёмной квартире: монитор на струбцине, чистые стены, рядом ровно две заклеенные картонные коробки вместо свёрнутых ковриков.
 
-Провенанс и права:
-- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
-  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
-- Сторонние лицензии не применяются: картинка наша, как и текстовые обложки редакции.
-- Модели товаров не изображаются: мебель и техника обобщённые.
+Провенанс: изображение создано по редакционному промпту. В кадре нет чужих фотографий, логотипов, брендов или узнаваемых людей. Сторонние лицензии не применяются.
 
-Промпт (итоговая итерация):
-Elegant hand-drawn editorial illustration for a home-office magazine, wide banner, full-bleed composition, in the warm info-graphic style: soft cream paper, muted palette of warm oak wood, slate blue-grey, cream, small amber and one fresh green accent. A rented apartment corner, calm and honest: a compact light-wood desk stands in front of a wide window with plain curtains, a monitor is held by a clamp-on arm fixed to the desk edge, a laptop closed beside it, a keyboard and a mug, a folding chair. The walls are completely clean and empty: no shelves, no pictures, no drill holes, only faint paint marks. A fabric tote bag sits on the floor with a rolled mat leaning against it, an extension power strip lies neatly on the floor along the skirting board, a small plant on the windowsill. Same floor line, soft daylight from the window, believable rental look. Neat, tidy but lived-in, generous margins, crisp measured linework, refined shading, no photorealism. Absolutely no text, letters, numbers, labels, logos, brand marks or watermark; no people.
+Итоговый промпт:
+Wide 16:9 carefully hand-drawn editorial illustration for a home-office magazine, warm cream paper, light oak, muted slate and soft sage, fine dark ink outlines, soft daylight, realistic rental apartment proportions, elegant architectural detail. A compact work corner by a wide apartment window: ordinary wooden desk, monitor on a visible clamp arm fixed to desk edge, keyboard, mug, simple folding chair. Wall is clean and undamaged, with no shelves, pictures or holes. On the floor against the wall place exactly two medium cardboard moving boxes, closed and clearly recognizable, each sealed with simple packing tape, plain with no labels. A fabric tote bag sits beside the boxes. No rolled rugs, no mats, no long rolled objects. Extension lead runs neatly along the skirting board; a small plant on the windowsill. Balanced airy composition, no people, no text, no logos, no watermark.
