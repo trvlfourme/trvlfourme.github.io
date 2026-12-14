@@ -1,11 +1,11 @@
 Файл: one-room-adult-and-kid.jpg (1376×774, 16:9)
 Создано и пересмотрено: 2026-12-14
 Сервис / модель: Codebuff generate_image / image-gen.
-Итерация: третья; первые два варианта не использованы, потому что не соответствовали нужному формату или деталям сцены.
-Постобработка: кадрирование и JPEG-сжатие через sharp, 1376×774, качество 81; файл 112 КБ. Производные 320/640 созданы заново. Подписей в кадре нет.
-Сцена: Одна комната с двумя зонами: взрослый кабинет и отдельный современный детский стол с ярким стулом, книгами, цветными коробами и рюкзаками.
+Итерация: четвёртая; повторно переработана по замечанию владельца и присланным ранее образцам.
+Постобработка: кадрирование и JPEG-сжатие через sharp, 1376×774, качество 81; файл 117 КБ. Производные 320/640 созданы заново. Подписей в кадре нет.
+Сцена: Одна комната с двумя зонами: взрослый кабинет и спокойный современный детский уголок; на низкой полке игрушки и книги, один рюкзак стоит на полу.
 
 Провенанс: изображение создано по редакционному промпту. В кадре нет чужих фотографий, логотипов, брендов или узнаваемых людей. Сторонние лицензии не применяются.
 
 Итоговый промпт:
-Wide 16:9 landscape hand-drawn editorial illustration, warm cream paper, light oak, soft sage, slate, restrained modern colors; refined dark ink outlines and realistic contemporary apartment proportions. One continuous room with two obvious zones. Left: adult office with full-size desk, monitor, keyboard and ergonomic swivel chair. Center: tall slim open bookcase divider. Right: unmistakably modern child zone for a school-age child, not a nursery: clearly smaller low activity desk, colorful contemporary child chair, drawing paper and colored pencils, cube storage with bright fabric bins, children’s books and a school backpack. Add one small framed child’s drawing with no readable writing. Make children’s zone look current and intentional, and clearly different from adult desk. One floor and shared window light. No text, logos or people.
+Wide 16:9 landscape hand-drawn editorial illustration, closely following the calm, airy composition of the supplied previous references: warm cream walls, pale oak floor and furniture, fine dark ink outlines, soft natural window light, restrained sage, dusty blue and muted terracotta accents. One continuous room, viewed straight on, with two clear zones. Left: adult home office with a substantial oak desk, desktop monitor, keyboard, small desk lamp and simple dark slate ergonomic swivel chair. Center: bright window with light curtains and a tall slim oak open bookshelf divider holding a modest selection of books. Right: modern school-age child's nook with a compact child-sized drawing desk, contemporary sage chair, paper and a few colored pencils; beside it, a low oak cubby shelf with colorful storage bins and children's books. Place exactly two toys on the cubby: a small wooden toy train and a soft teddy bear. Place exactly one small purple school backpack on the floor beside the cubby. No other backpacks or bags. Calm, spacious, uncluttered composition. No rugs, people, text or logos.

@@ -19,5 +19,5 @@
 ## Ревизии обложек по замечаниям владельца (2026-12-14)
 
 | `rooms-three-corners` | ревизия обложки 2026-12-14 по замечаниям владельца | `images/editorial/rooms-three-corners.jpg` | 2026-12-14 | Codebuff, generate_image (image-gen), итерация 3 | `images/editorial/rooms-three-corners.prompt.txt` | замена первой версии на текущую |
-| `one-room-adult-and-kid` | ревизия обложки 2026-12-14 по замечаниям владельца | `images/editorial/one-room-adult-and-kid.jpg` | 2026-12-14 | Codebuff, generate_image (image-gen), итерация 3 | `images/editorial/one-room-adult-and-kid.prompt.txt` | замена первой версии на текущую |
+| `one-room-adult-and-kid` | ревизия обложки 2026-12-14 по замечанию владельца: игрушки вместо двух рюкзаков на полке, один рюкзак на полу; возвращена спокойная композиция прошлых образцов | `images/editorial/one-room-adult-and-kid.jpg` | 2026-12-14 | Codebuff, generate_image (image-gen), итерация 4 | `images/editorial/one-room-adult-and-kid.prompt.txt` | финальная версия, 1376×774 |
 | `rental-clamp-desk` | ревизия обложки 2026-12-14 по замечаниям владельца | `images/editorial/rental-clamp-desk.jpg` | 2026-12-14 | Codebuff, generate_image (image-gen), итерация 3 | `images/editorial/rental-clamp-desk.prompt.txt` | замена первой версии на текущую |
