@@ -1,0 +1,27 @@
+Файл: 10-5-luchshih-ergonomichnyh-kresel-rejting.jpg (1376×768)
+Статья: /article/5-luchshih-ergonomichnyh-kresel-rejting/
+Создано: 2026-12-14
+Способ: генерация ИИ, сервис Codebuff (инструмент generate_image), модель image-gen, 1 итерация кадра.
+Постобработка: кадрирование до 1376×768 и JPEG-сжатие (качество 81) через sharp; подписи
+«НАКЛОН СПИНКИ ДО 126–135°», «ПОЯСНИЧНЫЙ УПОР», «ВЫСОТА СИДЕНЬЯ 43–53 СМ» и мерная линия
+наложены редакцией слоем SVG, не нейросетью. Производные 320/640 созданы заново.
+Смысл кадра: кресло в профиль с тремя параметрами, по которым его проверяют до покупки.
+Числа взяты из текста статьи: высота сиденья 43–53 см (SIHOO M57), наклон спинки 126–135°.
+
+Провенанс и права:
+- Изображение создано генеративной моделью по нашему промпту; произведение третьих лиц
+  не воспроизводится, чужих фото, логотипов, брендов и узнаваемых лиц в кадре нет.
+- Модель товара не изображается: кресло обобщённое, конкретные бренды не узнаются.
+- Сторонние лицензии не применяются: картинка наша, как и остальные обложки редакции.
+
+Промпт:
+Wide 16:9 hand-drawn editorial info-graphic illustration for a home-office magazine, warm cream
+paper background with fine grain, thin graphite ink outlines, muted palette of soft slate
+blue-grey mesh, warm oak, cream and a few small amber accents. One single ergonomic mesh office
+chair shown in strict SIDE PROFILE, standing alone, centred slightly to the right of the frame:
+breathable mesh backrest with a visible separate lumbar support pad, padded seat, one armrest
+with a soft pad, gas-lift column, five-star base with castors. Clear readable silhouette,
+measured technical-drawing feel, calm and elegant, subtle soft shadow on the floor line. Leave
+generous empty cream space above the chair and on the left side for measurement labels. No desk,
+no monitor, no people. Absolutely no text, letters, numbers, labels, rulers, arrows, logos or
+brand marks.

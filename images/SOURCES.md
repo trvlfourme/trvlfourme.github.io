@@ -28,7 +28,7 @@
 | `07-stol-s-elektroprivodom-polza-dlya-spiny.jpg` | Стол с электроприводом: тест моделей и реальная польза для спины | `stol-s-elektroprivodom-polza-dlya-spiny.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
 | `08-podstavka-dlya-nog-pod-stol-ergonomika.jpg` | Подставка для ног под стол: кому нужна и как выбрать | `podstavka-dlya-nog-pod-stol-ergonomika.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
 | `09-kak-vybrat-kreslo-dlya-spiny.jpg` | Как выбрать кресло для спины: 5 параметров и проверка по росту | `kak-vybrat-kreslo-dlya-spiny.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
-| `10-5-luchshih-ergonomichnyh-kresel-rejting.jpg` | 5 лучших эргономичных кресел до 35 000 рублей: честный рейтинг | `5-luchshih-ergonomichnyh-kresel-rejting.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
+| `10-5-luchshih-ergonomichnyh-kresel-rejting.jpg` | 5 лучших эргономичных кресел до 35 000 рублей: честный рейтинг | `5-luchshih-ergonomichnyh-kresel-rejting.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 · заменена 2026-12-14 на генерацию, см. раздел ниже |
 | `11-printer-dlya-doma-kompaktno-i-kuda-postavit.jpg` | Принтер для дома: как выбрать компактный и куда его поставить | `printer-dlya-doma-kompaktno-i-kuda-postavit.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
 | `12-rabota-za-noutbukom-bez-boli-v-shee.jpg` | Работа за ноутбуком без боли в шее: 4 аксессуара и один навык | `rabota-za-noutbukom-bez-boli-v-shee.svg` | собственная графика, SVG  | 2026-11-22 | 2026-11-22 |
 | `13-akusticheskie-paneli-dlya-domashnego-kabineta.jpg` | Акустические панели для домашнего кабинета: убираем эхо | `akusticheskie-paneli-dlya-domashnego-kabineta.svg` | собственная графика, SVG  | 2026-11-20 | 2026-11-20 |
@@ -62,6 +62,7 @@
 | `rooms-three-corners.jpg` | В какой комнате лучше работать: спальня, кухня или балкон | `rooms-three-corners.prompt.txt` | генерация ИИ (Codebuff, image-gen), редакция 2026-12-14 по замечаниям владельца, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
 | `one-room-adult-and-kid.jpg` | Рабочее место в 1-комнатной квартире с ребенком: гид 2026 | `one-room-adult-and-kid.prompt.txt` | генерация ИИ (Codebuff, image-gen), редакции 2026-12-14 по замечаниям владельца (включая игрушки вместо рюкзаков на полке), собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
 | `rental-clamp-desk.jpg` | Рабочее место в съёмной квартире: без сверления и следов | `rental-clamp-desk.prompt.txt` | генерация ИИ (Codebuff, image-gen), редакция 2026-12-14 по замечаниям владельца, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
+| `10-5-luchshih-ergonomichnyh-kresel-rejting.jpg` | 5 лучших эргономичных кресел до 35 000 рублей: честный рейтинг | `10-5-luchshih-ergonomichnyh-kresel-rejting.prompt.txt` | генерация ИИ (Codebuff, image-gen) + подписи SVG, собственная графика, сторонних лицензий нет | 2026-12-14 | 2026-12-14 |
 
 ## Старые обложки `images/editorial/*.jpg`
 
