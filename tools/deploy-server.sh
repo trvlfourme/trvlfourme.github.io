@@ -57,6 +57,9 @@ fi
 
 STAGE="$(mktemp -d)"
 trap 'rm -rf "$STAGE"' EXIT
+# mktemp даёт 700; cp -a src/. dst/ переносит права каталога-источника на корень сайта,
+# поэтому stage обязан быть 755, иначе сайт перестаёт читать веб-сервер (T-216).
+chmod 755 "$STAGE"
 shopt -s nullglob
 for item in $ITEMS; do
   matches=( $item )
@@ -124,7 +127,10 @@ fi
 # Сначала убираем прошлую версию каждой записи, чтобы удалённые файлы не висели на сайте,
 # потом копируем новую (как в .cpanel.yml).
 for item in $ITEMS; do rm -rf "$TARGET"/$item; done
+# Права корня сайта сохраняем: cp -a из stage/. иначе поставит их как у stage.
+TARGET_MODE="$(stat -c '%a' "$TARGET")"
 cp -a "$STAGE/." "$TARGET/"
+chmod "$TARGET_MODE" "$TARGET"
 /usr/bin/find "$TARGET" -name '*.md' -type f -delete 2>/dev/null || find "$TARGET" -name '*.md' -type f -delete
 
 echo "отправлено: файлов $FILES, объём $SIZE → $TARGET (HEAD $NEW_SHA)"
