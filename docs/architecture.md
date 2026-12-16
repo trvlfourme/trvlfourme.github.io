@@ -26,6 +26,7 @@
 | Состав публикации | `tools/public-manifest.txt` — единственный список того, что уезжает на сайт |
 | Задание панели | `.cpanel.yml` — команды кнопки «Deploy HEAD Commit» |
 | Выкладка по SSH | `bash tools/deploy-hothat.sh` — сухой прогон; `--push` — rsync |
+| Выкладка из терминала cPanel | `bash tools/deploy-server.sh` — сухой прогон; `--push` — `git pull --ff-only` и копирование в `~/kabinetdoma.ru` |
 | Правила сервера | `.htaccess`, генерируется `node tools/make-htaccess.js` |
 | Архив | `tools/archive/deploy-prod.sh` — выкладка на GitHub Pages, не используется |
 
@@ -55,6 +56,15 @@
 (по умолчанию `.secrets/hothat_ed25519`), порт — `HOTHAT_PORT`. С 20.11.2026 это запасной
 путь: с рабочей машины SSH к серверу не проходит (порт 22 — reset, 2222 — refused), `rsync`
 локально не установлен, поэтому выкладка идёт кнопками панели.
+
+**`tools/deploy-server.sh`.** Тот же деплой, что `.cpanel.yml`, но из терминала cPanel (SSH) в клоне
+`/home/<аккаунт>/repositories/kabinetdoma`: сухой прогон проверяет, что это нужный репозиторий
+(`tools/public-manifest.txt`), в клоне нет изменённых отслеживаемых файлов, состав по манифесту
+не содержит служебных путей и `.md`, а корень сайта доступен для записи. `--push` делает
+`git pull --ff-only origin main`, заново собирает состав, если HEAD изменился, удаляет прошлую
+версию записей манифеста и копирует новую в `$HOME/kabinetdoma.ru` (переопределяется
+`KD_DEPLOYPATH`, путь обязан заканчиваться на `/kabinetdoma.ru`). Исходный код — в клоне, поэтому
+скрипт надо запускать через `bash tools/deploy-server.sh` после `git pull`.
 
 **Требования к клону.** «Deploy HEAD Commit» серая, пока в клоне есть незакоммиченные правки
 или пока панель не видит `.cpanel.yml` в HEAD. Поэтому `.cpanel.yml`, `tools/` и `.htaccess`
